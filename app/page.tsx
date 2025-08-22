@@ -315,32 +315,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Newsletter Section */}
-      <section className="py-16 bg-gradient-to-r from-blue-600 to-purple-600">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto text-center text-white">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Never Miss a Tech Update
-            </h2>
-            <p className="text-xl text-blue-100 mb-8">
-              Subscribe to our newsletter and get the latest tech reviews, news, and exclusive content delivered to your inbox.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
-              <input
-                type="email"
-                placeholder="Enter your email address"
-                className="flex-1 px-6 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-blue-300 focus:outline-none"
-              />
-              <button className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">
-                Subscribe
-              </button>
-            </div>
-            <p className="text-blue-200 text-sm mt-4">
-              Join 50,000+ tech enthusiasts. No spam, unsubscribe anytime.
-            </p>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
