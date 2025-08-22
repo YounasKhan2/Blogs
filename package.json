@@ -44,7 +44,7 @@
     "web-vitals": "^5.0.3"
   },
   "devDependencies": {
-    "@netlify/plugin-nextjs": "^5.11.4",
+    "@netlify/plugin-nextjs": "^5.12.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19.1.8",
